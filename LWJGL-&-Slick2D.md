@@ -8,7 +8,7 @@ LWJGL is an enabling technology and provides low-level access. It is not a frame
 LWJGL is open source software and freely available at no charge.
 
 ### Slick2D 
-Slick2D is an easy to use set of tools and utilities wrapped around LWJGL OpenGL bindings to make 2D Java game development easier.
+is an easy to use set of tools and utilities wrapped around LWJGL OpenGL bindings to make 2D Java game development easier.
 
 Slick2D includes support for images, animations, particles, sounds, music and much much more. Additionally there are many community based projects that add additional functionality such as entity support, theme-able widgets and box2d wrappers.
 
