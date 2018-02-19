@@ -4,7 +4,7 @@ Is a tower defence game where you have to put towers, and stop the enemies by ki
 
 Eastern Adventure TD contains the following features:
 
-• The actual game
-• Editor mode
-• Save & Load Options
-• Endless amount of _no_ fun.
+* The actual game
+* Editor mode
+* Save & Load Options
+* Endless amount of _no_ fun.
